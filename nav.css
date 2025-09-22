@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Jua&family=Onest:wght@100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Onest';
+    background-color: #fffbff;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+}
+
+.navbar ul {
+    display: flex;
+    flex-direction: row;
+}
+
+.navbar li {
+    display: flex;
+    margin-left: 40px;
+    margin-top: 37px;
+    font-size: 17px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #ffbad3;
+    font-weight: 700;
+    transition: all 0.4s ease;
+}
+
+.navbar a:hover {
+    color: #be3b69;
+}
+
+.navbar button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-color: #ffbad3;
+    border-radius: 12px;
+    width: 150px;
+    height: 30px;
+    margin: 25px;
+    margin-right: 50px;
+}
+
+.navbar button:hover {
+    border-color: #be3b69;
+}
+
+.logo {
+    margin: 25px;
+    margin-left: 50px;
+    color: #ffbad3;
+    font-family: 'Jua';
+    font-size: 30px;
+}

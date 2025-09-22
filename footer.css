@@ -1,0 +1,125 @@
+.parent {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 8px;
+    height: 300px;
+    background-color: #be3b69;
+    ;
+}
+
+.div1 {
+    grid-column: span 2 / span 2;
+    grid-row: span 3 / span 3;
+    grid-row-start: 2;
+    background-color: #be3b69;
+}
+
+.div2 {
+    grid-row: span 3 / span 3;
+    grid-column-start: 3;
+    grid-row-start: 2;
+    background-color: #be3b69;
+}
+
+.div3 {
+    grid-row: span 3 / span 3;
+    grid-column-start: 4;
+    grid-row-start: 2;
+    background-color: #be3b69;
+}
+
+.div4 {
+    grid-row: span 3 / span 3;
+    grid-column-start: 5;
+    grid-row-start: 2;
+    background-color: #be3b69;
+}
+
+.btn-fotter {
+    display: flex;
+    flex-direction: column;
+    margin: 30px;
+    margin-left: 60px;
+    background-color: #be3b69;
+}
+
+.btn-fotter button {
+    margin-top: 20px;
+    border: none;
+    background-color: #ffbad3;
+    height: 33px;
+    width: 450px;
+    border-radius: 11px;
+    transition: 0.4s ease;
+}
+
+.btn-fotter a {
+    height: 33px;
+    width: 450px;
+    border-radius: 11px;
+}
+
+.btn-fotter button a {
+    background-color: #ffbad300;
+    text-decoration: none;
+    color: #be3b69;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.btn-fotter button:hover {
+    background-color: #fc87b2;
+}
+
+.btn-fotter a:hover {
+    background-color: #fc87b200;
+}
+
+.btn-fotter {
+    font-size: 30px;
+    font-weight: 600;
+    color: #ffbad3;
+}
+
+.btn-fotter i {
+    background-color: #be3b69;
+}
+
+.links {
+    margin: 30px;
+    background-color: #be3b69;
+}
+
+.links ul {
+    background-color: #be3b69;
+}
+
+.links a {
+    background-color: #be3b69;
+    text-decoration: none;
+    color: #fc87b2;
+    transition: 0.3s ease;
+}
+
+.links a:hover {
+    color: #e9b4c8;
+}
+
+.links li {
+    background-color: #be3b69;
+    list-style: none;
+    margin-top: 15px;
+    font-size: 18px;
+}
+
+.links h4 {
+    background-color: #be3b69;
+    font-size: 22px;
+    color: #5a0422;
+}
+
+.copy {
+    text-align: center;
+    color: #5a0422;
+}
